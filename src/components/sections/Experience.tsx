@@ -6,7 +6,7 @@ export function Experience() {
     <Section id="experience" eyebrow="Career" title="Experience with impact">
       <ol className="border-t border-line">
         {profile.experience.map((role, index) => (
-          <li key={role.id} className="group grid gap-6 border-b border-line py-8 transition-colors hover:bg-white/[0.012] md:grid-cols-[170px_260px_1fr] md:py-10">
+          <li key={role.id} className="group grid gap-6 border-b border-line py-8 transition-colors hover:bg-fg/[0.03] md:grid-cols-[170px_260px_1fr] md:py-10">
             <div className="text-[10px] font-semibold tracking-[0.18em] text-accent/80 uppercase">
               0{index + 1} / {role.start} — {role.end}
             </div>

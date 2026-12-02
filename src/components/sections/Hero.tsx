@@ -7,7 +7,7 @@ export function Hero() {
       id="top"
       className="relative min-h-[calc(100vh-5rem)] overflow-hidden border-b border-line"
     >
-      <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle_at_center,rgba(7,17,31,0.18),rgba(7,17,31,0.92)_78%)]" />
+      <div className="hero-veil pointer-events-none absolute inset-0 z-0" />
       <Container>
         <div className="relative flex min-h-[calc(100vh-5rem)] items-center justify-center py-12 md:py-8">
           <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-col items-center py-8 text-center md:py-12">
@@ -25,7 +25,7 @@ export function Hero() {
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a
                 href="#work"
-                className="group inline-flex items-center gap-3 rounded-full border border-accent/50 bg-accent px-5 py-3 text-sm font-bold text-[#06101d] transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-bright"
+                className="group inline-flex items-center gap-3 rounded-full border border-accent/50 bg-accent px-5 py-3 text-sm font-bold text-on-accent transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-bright"
               >
                 Explore work
                 <span
@@ -37,7 +37,7 @@ export function Hero() {
               </a>
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex items-center gap-3 rounded-full border border-line bg-white/[0.025] px-5 py-3 text-sm font-semibold text-fg transition-all duration-300 hover:border-accent/50 hover:text-accent"
+                className="inline-flex items-center gap-3 rounded-full border border-line bg-bg-elevated px-5 py-3 text-sm font-semibold text-fg transition-all duration-300 hover:border-accent/50 hover:text-accent"
               >
                 Start a conversation
                 <span aria-hidden="true">↗</span>
@@ -47,8 +47,8 @@ export function Hero() {
             <dl className="mx-auto mt-14 grid w-full max-w-xl grid-cols-3 border-y border-line">
               {[
                 ["05+", "Years building"],
-                ["03", "Core platforms"],
-                ["04.0", "CS GPA"],
+                ["08", "Models shipped"],
+                ["2M+", "Daily requests"],
               ].map(([value, label]) => (
                 <div
                   key={label}

@@ -1,9 +1,10 @@
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { Container } from "@/components/ui/Container";
 import { profile } from "@/content/profile";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-50 border-b border-line/70 bg-[#07111f]/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-bg/75 backdrop-blur-xl">
       <Container>
         <div className="flex h-20 items-center justify-between gap-4">
           <a
@@ -11,7 +12,7 @@ export function SiteHeader() {
             className="header-hover group flex shrink-0 items-center gap-3 text-sm font-semibold tracking-tight text-fg"
             aria-label="Back to top"
           >
-            <span className="tech-pulse relative flex size-10 items-center justify-center overflow-hidden border border-accent/40 bg-accent/[0.07] text-xs font-bold text-accent transition-all duration-500 group-hover:-translate-y-0.5 group-hover:border-accent group-hover:bg-accent group-hover:text-[#07111f] group-hover:shadow-[0_0_30px_rgba(102,216,255,.24)]">
+            <span className="tech-pulse relative flex size-10 items-center justify-center overflow-hidden border border-accent/40 bg-accent/[0.07] text-xs font-bold text-accent transition-all duration-500 group-hover:-translate-y-0.5 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent group-hover:shadow-[0_0_30px_rgba(102,216,255,.24)]">
               <span className="absolute inset-0 translate-x-[-140%] skew-x-[-18deg] bg-white/35 transition-transform duration-700 group-hover:translate-x-[140%]" />
               <span className="header-hover__label relative">LF</span>
             </span>
@@ -41,19 +42,22 @@ export function SiteHeader() {
             ))}
           </nav>
 
-          <a
-            href={`mailto:${profile.email}`}
-            className="header-hover group relative inline-flex shrink-0 items-center gap-2 overflow-hidden border border-accent/40 px-3 py-2.5 text-xs font-semibold text-accent transition-all duration-300 hover:border-accent hover:text-[#07111f] hover:shadow-[0_10px_30px_rgba(102,216,255,.16)] md:px-4"
-          >
-            <span className="absolute inset-0 translate-y-full bg-accent transition-transform duration-300 ease-out group-hover:translate-y-0" />
-            <span className="header-hover__label relative hidden sm:inline">Email</span>
-            <span
-              aria-hidden="true"
-              className="header-hover__label relative"
+          <div className="flex shrink-0 items-center gap-2">
+            <ThemeToggle />
+            <a
+              href={`mailto:${profile.email}`}
+              className="header-hover group relative inline-flex shrink-0 items-center gap-2 overflow-hidden border border-accent/40 px-3 py-2.5 text-xs font-semibold text-accent transition-all duration-300 hover:border-accent hover:text-on-accent hover:shadow-[0_10px_30px_rgba(102,216,255,.16)] md:px-4"
             >
-              ↗
-            </span>
-          </a>
+              <span className="absolute inset-0 translate-y-full bg-accent transition-transform duration-300 ease-out group-hover:translate-y-0" />
+              <span className="header-hover__label relative hidden sm:inline">Email</span>
+              <span
+                aria-hidden="true"
+                className="header-hover__label relative"
+              >
+                ↗
+              </span>
+            </a>
+          </div>
         </div>
       </Container>
     </header>

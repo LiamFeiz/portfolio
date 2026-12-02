@@ -23,7 +23,10 @@ export type FeaturedWork = {
   id: string;
   title: string;
   summary: string;
+  category: string;
+  impact?: string;
   tags: string[];
+  href?: string;
 };
 
 export type Education = {

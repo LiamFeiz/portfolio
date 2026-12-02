@@ -7,7 +7,7 @@ export function Contact() {
       <div className="grid items-end gap-10 md:grid-cols-[1fr_420px]">
         <div>
           <p className="max-w-xl text-lg leading-8 text-muted">
-            Open to full-stack, AI product, and e-commerce opportunities. Tell me what you’re shaping, and I’ll help find the clearest path to a working solution.
+            Open to machine learning, AI evaluation, and LLM product opportunities. Tell me what you’re building, and I’ll help improve model quality and production performance.
           </p>
           <a
             href={`mailto:${profile.email}`}
