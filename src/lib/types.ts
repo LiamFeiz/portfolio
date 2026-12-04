@@ -24,7 +24,9 @@ export type FeaturedWork = {
   title: string;
   summary: string;
   category: string;
-  impact?: string;
+  images: [string, string];
+  duration: string;
+  result: string;
   tags: string[];
   href?: string;
 };

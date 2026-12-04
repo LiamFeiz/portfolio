@@ -13,11 +13,9 @@ html[data-theme="dark"] {
   --on-accent: #06101d;
   --card: rgba(9, 21, 34, 0.78);
   --card-hover: rgba(13, 28, 43, 0.88);
-  --scene-overlay:
-    linear-gradient(180deg, rgba(7, 17, 31, 0.42) 0%, rgba(7, 17, 31, 0.62) 42%, rgba(5, 13, 24, 0.88) 100%),
-    radial-gradient(ellipse at 50% 42%, rgba(7, 17, 31, 0.18), rgba(7, 17, 31, 0.72) 70%);
+  --scene-overlay: none;
   --grid-line: rgba(126, 210, 255, 0.07);
-  --grid-opacity: 0.14;
+  --grid-opacity: 0;
   --scrollbar-track: #07111f;
   --scrollbar-thumb: #27556a;
 }
@@ -34,11 +32,9 @@ html[data-theme="light"] {
   --on-accent: #ffffff;
   --card: rgba(255, 255, 255, 0.62);
   --card-hover: rgba(255, 255, 255, 0.82);
-  --scene-overlay:
-    linear-gradient(180deg, rgba(232, 244, 250, 0.38) 0%, rgba(232, 244, 250, 0.58) 42%, rgba(214, 234, 244, 0.86) 100%),
-    radial-gradient(ellipse at 50% 42%, rgba(255, 255, 255, 0.08), rgba(214, 234, 244, 0.7) 72%);
+  --scene-overlay: none;
   --grid-line: rgba(18, 72, 96, 0.08);
-  --grid-opacity: 0.22;
+  --grid-opacity: 0;
   --scrollbar-track: #d7eaf4;
   --scrollbar-thumb: #7aa4b8;
 }
@@ -106,11 +102,11 @@ html[data-theme="dark"] .site-scene__image--night {
 }
 
 html[data-theme="light"] .site-scene__image--atrium {
-  animation: scene-crossfade 32s ease-in-out infinite;
+  opacity: 0;
 }
 
 html[data-theme="light"] .site-scene__image--day {
-  animation: scene-crossfade-alt 32s ease-in-out infinite;
+  opacity: 1;
 }
 
 .theme-icon--moon {
@@ -131,18 +127,6 @@ html[data-theme="light"] .theme-icon--moon {
   background: var(--scene-overlay);
 }
 
-@keyframes scene-crossfade {
-  0%, 38% { opacity: 1; }
-  50%, 88% { opacity: 0; }
-  100% { opacity: 1; }
-}
-
-@keyframes scene-crossfade-alt {
-  0%, 38% { opacity: 0; }
-  50%, 88% { opacity: 1; }
-  100% { opacity: 0; }
-}
-
 body::before {
   content: "";
   position: fixed;
@@ -158,7 +142,7 @@ body::before {
 }
 
 .hero-veil {
-  background: radial-gradient(circle at center, transparent 0%, color-mix(in srgb, var(--bg) 55%, transparent) 78%);
+  background: none;
 }
 
 ::selection {

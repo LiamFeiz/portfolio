@@ -42,7 +42,12 @@ export const profile: Profile = {
       title: "RAG Support Assistant",
       summary:
         "Built an internal retrieval-augmented assistant that grounds answers in organizational knowledge and accelerates support workflows.",
-      impact: "31% faster resolution",
+      images: [
+        "/projects/rag-support-assistant-1.webp",
+        "/projects/rag-support-assistant-2.webp",
+      ],
+      duration: "6 months",
+      result: "31% faster ticket resolution",
       tags: ["RAG", "LLMs", "Python", "Vector search"],
     },
     {
@@ -51,7 +56,12 @@ export const profile: Profile = {
       title: "Intent Classification System",
       summary:
         "Fine-tuned and evaluated a DistilBERT model, then deployed it behind a low-latency REST API for production intent routing.",
-      impact: "0.81 → 0.91 F1",
+      images: [
+        "/projects/intent-classifier-1.webp",
+        "/projects/intent-classifier-2.webp",
+      ],
+      duration: "4 months",
+      result: "F1 improved from 0.81 to 0.91",
       tags: ["DistilBERT", "Hugging Face", "FastAPI", "MLflow"],
     },
     {
@@ -60,7 +70,12 @@ export const profile: Profile = {
       title: "Two-Tower Recommender",
       summary:
         "Developed a two-tower recommendation model and designed an experiment to measure its impact on user engagement.",
-      impact: "+12% click-through",
+      images: [
+        "/projects/two-tower-recommender-1.webp",
+        "/projects/two-tower-recommender-2.webp",
+      ],
+      duration: "5 months",
+      result: "+12% click-through in A/B test",
       tags: ["PyTorch", "Spark", "A/B testing", "Kubernetes"],
     },
     {
@@ -69,7 +84,12 @@ export const profile: Profile = {
       title: "Support-Ticket Summarizer",
       summary:
         "Created an open-source tool that transforms lengthy support conversations into concise, actionable summaries.",
-      impact: "450 GitHub stars",
+      images: [
+        "/projects/support-ticket-summarizer-1.webp",
+        "/projects/support-ticket-summarizer-2.webp",
+      ],
+      duration: "3 months",
+      result: "450 GitHub stars and 3 teams adopted",
       tags: ["T5", "Python", "FastAPI", "Open source"],
     },
   ],
