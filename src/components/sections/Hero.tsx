@@ -9,20 +9,20 @@ export function Hero() {
     >
       <div className="hero-veil pointer-events-none absolute inset-0 z-0" />
       <Container>
-        <div className="relative flex min-h-[calc(100vh-5rem)] items-center justify-center py-12 md:py-8">
-          <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-col items-center py-8 text-center md:py-12">
+        <div className="relative flex min-h-[calc(100vh-5rem)] items-center justify-start py-12 md:py-8">
+          <div className="relative z-10 flex w-full max-w-2xl flex-col items-start py-8 text-left md:py-12">
             <h1
-              className="hero-name flex items-baseline justify-center whitespace-nowrap text-[clamp(3.6rem,8vw,7.2rem)] font-semibold leading-none tracking-[-0.075em] text-fg"
+              className="hero-name flex items-baseline justify-start whitespace-nowrap text-[clamp(3.6rem,8vw,7.2rem)] font-semibold leading-none tracking-[-0.075em] text-fg"
               aria-label="Liam Feiz"
             >
               <span className="name-line" data-text="Liam">Liam</span>
               <span className="name-line ml-[0.14em] text-accent" data-text="Feiz.">Feiz.</span>
             </h1>
-            <p className="mx-auto mt-8 max-w-xl text-lg leading-8 text-muted md:text-xl">
+            <p className="mt-8 max-w-xl text-lg leading-8 text-muted md:text-xl">
               {profile.role}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <div className="mt-8 flex flex-wrap items-center justify-start gap-3">
               <a
                 href="#work"
                 className="group inline-flex items-center gap-3 rounded-full border border-accent/50 bg-accent px-5 py-3 text-sm font-bold text-on-accent transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-bright"
@@ -44,7 +44,7 @@ export function Hero() {
               </a>
             </div>
 
-            <dl className="mx-auto mt-14 grid w-full max-w-xl grid-cols-3 border-y border-line">
+            <dl className="mt-14 grid w-full max-w-xl grid-cols-3 border-y border-line">
               {[
                 ["05+", "Years building"],
                 ["08", "Models shipped"],
